@@ -10,6 +10,7 @@ Recruiters spend seconds on a first pass and judge the page as an image before t
 Read these when you need them:
 - `references/rubric.md`: what each score from 1 to 10 means. Read it before scoring so scores stay consistent between reviews.
 - `references/guidelines.md`: the resume norms this skill is based on, with sources. Read it when a recommendation needs backing.
+- `references/bullet-writing.md`: the XYZ formula, metric types, strong verbs, and before and after patterns. Read it before writing any rewrite example or explaining why a bullet is weak.
 
 ## Step 1: Extract
 
@@ -71,14 +72,16 @@ Use exactly this structure every time. Keep it short and scannable. Do not add o
 Target: <role> | Pages: <n> | Format: <Jake-style, plain single column, or custom>
 
 ## Scores (out of 10)
-| Area | Score | Reason |
-|---|---|---|
-| Layout and first impression | x/10 | <one line> |
-| Content and bullets | x/10 | <one line> |
-| Impact and metrics | x/10 | <one line> |
-| Skills and relevance | x/10 | <one line> |
-| Consistency and polish | x/10 | <one line> |
-| **Overall** | **x.x/10** | <band name> |
+| Area | Weight | Score | Reason |
+|---|---|---|---|
+| Impact and metrics | 30% | x/10 | <one line> |
+| Content and bullets | 25% | x/10 | <one line> |
+| Layout and first impression | 15% | x/10 | <one line> |
+| Skills and relevance | 15% | x/10 | <one line> |
+| Consistency and polish | 15% | x/10 | <one line> |
+| **Overall (weighted)** | **100%** | **x.x/10** | <band name> |
+
+Biggest upside: <area, and the one change that would raise it most>
 
 ## Strengths
 - <2 to 5 specific things that work, quoting the resume>
@@ -100,16 +103,20 @@ Target: <role> | Pages: <n> | Format: <Jake-style, plain single column, or custo
 - <items to confirm, or "Nothing unclear.">
 
 ### Rewrite examples
-- Before: "<bullet>"
-  After: "<stronger bullet>"
+- Before: "<exact original>"
+  After: "<rewrite>"
+  Why: <which of X, Y, Z was missing or weak>
+  Fill in: <placeholder to replace with a real number, or "nothing">
 ```
 
 Rules:
-- The overall score is the plain average of the five area scores, rounded to one decimal. Band names are in `references/rubric.md`.
+- The overall score is the weighted sum: score times weight, added up over the five areas, rounded to one decimal (half rounds up). Weights are fixed and listed in `references/rubric.md`. Do the arithmetic, do not estimate it.
+- Biggest upside is the area with the largest (10 minus score) times weight. If tied, pick the higher weight. Name one concrete change that would raise it.
 - Use whole numbers for area scores. Use the rubric anchors, not gut feeling.
 - Every strength and issue cites something concrete from the resume.
 - Rewrite examples use only facts already on the resume. If a metric is missing, write a placeholder like `[X%]` and tell the user to fill in the real number. Never invent numbers, employers, or experience.
-- Give 2 or 3 rewrite examples. Omit a Recommendations subsection only if it has nothing in it, except Technical check, which always appears.
+- Give 3 to 5 rewrite examples, from the weakest bullets, experience before projects, using the Before, After, Why, Fill in format from `references/bullet-writing.md`. If the user asks how to write a better bullet, answer from that file with the XYZ formula and one matching pattern.
+- Omit a Recommendations subsection only if it has nothing in it, except Technical check, which always appears.
 - Be kind but direct. Do not inflate scores to be nice and do not invent flaws.
 
 ## Add or cut by stage

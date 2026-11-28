@@ -16,11 +16,18 @@ The norms behind the skill, with where they came from. These come from a web sea
 
 The XYZ formula is attributed to Google through secondary sources. Google's own page was not found. Some writers say it is the older "results first" technique under a new name.
 
-## More examples
+## Example resumes and guides
 
-Found in the search but not reviewed in detail:
-- [CMU SCS graduate resume guide](https://www.cmu.edu/career/documents/sample-resumes-cover-letters/scs_graduate_resume_guide_2023.pdf)
-- [Harvard College CS resume example](https://cdn-careerservices.fas.harvard.edu/wp-content/uploads/sites/161/2025/07/Harvard-College-CS-Resume-Example.pdf)
+Good sources to compare a resume against. Listed by how much to trust them, most first. Pages were found through search and not all were read in full.
+
+| Source | What it is |
+|---|---|
+| [Georgia Tech CS resume guide (2026 PDF)](https://www.cc.gatech.edu/sites/default/files/documents/2026/GT%20CS%20Resume%20Guide%20compressed_1.pdf) | University CS guide, includes projects in place of experience |
+| [Huntr: 26 software engineer resume examples](https://huntr.co/resume-examples/software-engineer-resume-examples) | Built from real resumes that reached interviews (claim is self-reported) |
+| [Tech Interview Handbook resume guide](https://techinterviewhandbook.org/resume) | Web guide aimed at FAANG-style roles |
+| [Blind software engineer resume guide](https://www.teamblind.com/resources/software-engineer-resume-guide-real-advice-from-tech-professionals-on-blind) | Advice from working engineers and recruiters |
+| [CMU SCS sample resumes (PDF)](https://www.cmu.edu/career/documents/sample-resumes-cover-letters/sample-resumes_scs.pdf) | Official CS samples, date not confirmed |
+| [CMU SCS graduate resume guide (PDF)](https://www.cmu.edu/career/documents/sample-resumes-cover-letters/scs_graduate_resume_guide_2023.pdf) | Sample layouts, 2023 |
 
 ## Popular format: Jake's Resume
 

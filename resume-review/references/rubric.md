@@ -47,9 +47,25 @@ Score each area from 1 to 10 using the anchors below. Always pick the anchor tha
 - 3-4: Multiple typos or mixed formats
 - 1-2: Pervasive errors
 
+## Weights
+
+Areas do not count equally. Recruiters decide mostly on what you did and what it achieved, then on how clearly it is written. Layout, skills and polish matter, but they rarely carry a resume on their own.
+
+| Area | Weight |
+|---|---|
+| Impact and metrics | 30% |
+| Content and bullets | 25% |
+| Layout and first impression | 15% |
+| Skills and relevance | 15% |
+| Consistency and polish | 15% |
+
 ## Overall
 
-Overall is the average of the five area scores, rounded to one decimal.
+Overall = sum of (area score x weight), rounded to one decimal, with half rounding up.
+
+Example: layout 8, content 8, impact 8, skills 6, polish 8 gives 8(0.15) + 8(0.25) + 8(0.30) + 6(0.15) + 8(0.15) = 7.7.
+
+Biggest upside is the area with the largest (10 minus score) x weight. In a tie, take the higher weight.
 
 | Overall | Band |
 |---|---|

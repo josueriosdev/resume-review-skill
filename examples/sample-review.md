@@ -4,14 +4,16 @@ Target: SWE intern | Pages: 1 | Format: plain single column
 This is a made-up resume used only to show the output format.
 
 ## Scores (out of 10)
-| Area | Score | Reason |
-|---|---|---|
-| Layout and first impression | 7/10 | Clean single column, but text runs past the right margin in Skills |
-| Content and bullets | 6/10 | Half the bullets describe duties, not results |
-| Impact and metrics | 5/10 | Only one project bullet has a number |
-| Skills and relevance | 6/10 | Long list with filler and unbacked items |
-| Consistency and polish | 8/10 | One typo and mixed date formats |
-| **Overall** | **6.4/10** | Solid, needs work |
+| Area | Weight | Score | Reason |
+|---|---|---|---|
+| Impact and metrics | 30% | 5/10 | Only one project bullet has a number |
+| Content and bullets | 25% | 6/10 | Half the bullets describe duties, not results |
+| Layout and first impression | 15% | 7/10 | Clean single column, but text runs past the right margin in Skills |
+| Skills and relevance | 15% | 6/10 | Long list with filler and unbacked items |
+| Consistency and polish | 15% | 8/10 | One typo and mixed date formats |
+| **Overall (weighted)** | **100%** | **6.2/10** | Solid, needs work |
+
+Biggest upside: Impact and metrics. Add numbers to the project bullets.
 
 ## Strengths
 - Clean one-page layout with standard section names that parse well
@@ -43,5 +45,15 @@ This is a made-up resume used only to show the output format.
 ### Rewrite examples
 - Before: "Responsible for building the backend of a task app"
   After: "Built a Flask and PostgreSQL backend for a task app used by [X] students"
+  Why: Duty statement with no outcome (missing X and Y)
+  Fill in: how many students use it
+
 - Before: "Worked on improving page load times"
   After: "Cut page load time from [X]s to [Y]s by lazy-loading images and caching API responses"
+  Why: No measure and no named technique (missing Y and Z)
+  Fill in: load time before and after
+
+- Before: "Improved speed by 500%"
+  After: "Reduced report generation time from [X] minutes to [Y] by batching database queries"
+  Why: Number has no baseline and no action
+  Fill in: time before and after
