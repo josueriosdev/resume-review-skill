@@ -22,6 +22,16 @@ Found in the search but not reviewed in detail:
 - [CMU SCS graduate resume guide](https://www.cmu.edu/career/documents/sample-resumes-cover-letters/scs_graduate_resume_guide_2023.pdf)
 - [Harvard College CS resume example](https://cdn-careerservices.fas.harvard.edu/wp-content/uploads/sites/161/2025/07/Harvard-College-CS-Resume-Example.pdf)
 
+## Popular format: Jake's Resume
+
+The most common CS resume template, a free LaTeX single-column layout by Jake Gutierrez (MIT license). The original repo is archived, and the Overleaf version is the one most people use. Rutgers recommends it by name.
+
+- [Jake's Resume on Overleaf](https://www.overleaf.com/latex/templates/jakes-resume/syzfjbzwjncs)
+- [jakegut/resume on GitHub](https://github.com/jakegut/resume)
+- [Rutgers USACS resume page](https://usacs.cs.rutgers.edu/resources/career/resume)
+
+The skill treats it as a reference, not a requirement. It only suggests switching when a resume's layout looks off or hard to parse.
+
 ## Template
 
 1. Header: name, email, phone, LinkedIn, GitHub or portfolio

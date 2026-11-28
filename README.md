@@ -6,6 +6,7 @@ A Claude Code skill that reviews a resume PDF like a recruiter would. It reads t
 
 - Extracts text, fonts, sizes and links, and renders each page to an image
 - Checks layout, content, bullets, metrics, skills, consistency and typos
+- Identifies the format (Jake's Resume style, plain single column, or custom) and suggests a common template only if the layout looks off
 - Runs a quick technical sense check (would a recruiter follow it, would an engineer believe it)
 - Scores five areas out of 10 and averages them into an overall score
 - Recommends fixes, decisions, what to add or cut, and bullet rewrites

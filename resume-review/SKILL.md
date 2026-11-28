@@ -33,6 +33,12 @@ Visual (from the images):
 - Consistent bolding, italics, bullet style and spacing
 - Columns, icons, graphics, tables, or images that hurt parsing
 
+Format check (light, not strict):
+- Compare the layout to the common CS template, Jake's Resume (single column, centered name with one contact line, small-caps section headings with a rule under each, bold org with right-aligned dates, italic role with right-aligned location, round bullets, skills as labeled lines). Other plain single-column templates are fine too.
+- Name the format in the output: "Jake-style", "plain single column", or "custom". Close variants count as matching.
+- A custom format is not a flaw if it is clean and parses well. Only recommend switching when the layout looks off or weird: multiple columns, sidebars, skill bars, icons, photos, text boxes, heavy color, decorative fonts, dates or headings placed inconsistently, or an unusual section order.
+- When recommending a switch, point to Jake's Resume and keep it to one line in "Decide". Mention that the same content moves over easily. Do not require it.
+
 Content (from the text):
 - Header: name, email, phone, LinkedIn, GitHub or portfolio, working links, no unneeded items (full address, photo)
 - Section order suits their stage (students and new grads: Education near the top)
@@ -62,7 +68,7 @@ Use exactly this structure every time. Keep it short and scannable. Do not add o
 
 ```
 # Resume Review: <name or filename>
-Target: <role> | Pages: <n>
+Target: <role> | Pages: <n> | Format: <Jake-style, plain single column, or custom>
 
 ## Scores (out of 10)
 | Area | Score | Reason |

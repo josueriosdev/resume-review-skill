@@ -1,5 +1,5 @@
 # Resume Review: sample_resume.pdf
-Target: SWE intern | Pages: 1
+Target: SWE intern | Pages: 1 | Format: plain single column
 
 This is a made-up resume used only to show the output format.
 
