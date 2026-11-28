@@ -1,0 +1,119 @@
+---
+name: resume-review
+description: Review a resume PDF the way a recruiter would, checking both the extracted text and the rendered page images, then give 1-10 scores, strengths, growth areas, and concrete recommendations. Built for CS, SWE intern and new grad resumes. Use whenever the user shares a resume or CV PDF, asks to review, critique, rate, score, roast, or improve a resume, or asks what to add or cut, even if they never say "review".
+---
+
+# Resume Review
+
+Recruiters spend seconds on a first pass and judge the page as an image before they read the words. So review both: the text for content and errors, the rendered pages for layout and impression. Be honest and specific, never generic.
+
+Read these when you need them:
+- `references/rubric.md`: what each score from 1 to 10 means. Read it before scoring so scores stay consistent between reviews.
+- `references/guidelines.md`: the resume norms this skill is based on, with sources. Read it when a recommendation needs backing.
+
+## Step 1: Extract
+
+```bash
+uv run --with pymupdf python <skill-dir>/scripts/extract.py "<resume.pdf>" /tmp/resume-review
+```
+
+If `uv` is missing, use a virtualenv with `pip install pymupdf`. The script prints page count, fonts, font sizes and links, and writes `page-N.png` and `page-N.txt`. Look at every PNG and read the text. If the PDF has no extractable text, say so (ATS parsers can't read it either) and review from the images.
+
+Target role: use what the user said, otherwise infer it (intern if graduation is more than 6 months away and no full-time role is mentioned, new grad if graduating soon). State the target in the output. If it is truly unclear, assume SWE new grad and say so.
+
+Resume paths: never guess between several versions silently. If many resume files exist, pick the newest, say which, and offer to run another.
+
+## Step 2: Check
+
+Visual (from the images):
+- One page unless 10+ years of experience
+- Clear hierarchy, readable in 10 seconds
+- Margins, whitespace, density, alignment, text running past margins, large empty areas
+- Number of fonts, body text about 10pt or more
+- Consistent bolding, italics, bullet style and spacing
+- Columns, icons, graphics, tables, or images that hurt parsing
+
+Content (from the text):
+- Header: name, email, phone, LinkedIn, GitHub or portfolio, working links, no unneeded items (full address, photo)
+- Section order suits their stage (students and new grads: Education near the top)
+- Bullets: strong verb, specific outcome, number, tech named, 2 to 4 per entry, one or two lines each
+- Weak phrasing: "responsible for", "worked on", "helped with", unexplained buzzwords
+- Skills: grouped, relevant, believable, every skill backed somewhere on the resume, tools used in bullets also appear in Skills
+- Projects and experience: relevance to the target role, depth, evidence of impact
+- Objective statement (outdated for students; a one-line summary is optional)
+- GPA only if strong, dates and gaps, tense (current role present, past roles past)
+
+Consistency and errors:
+- Typos and grammar, capitalization of tech names (GitHub, JavaScript, PostgreSQL)
+- Date, location and punctuation format, bullet endings, repeated opening verbs
+- Same pattern in every entry
+
+Technical sense check (quick and light, not an audit):
+- Ask whether a recruiter would follow each bullet and whether an engineer would find it believable
+- Flag unexplained jargon, acronyms or internal project names that only the author understands
+- Flag combinations that do not make sense (a tool used for something it does not do, a technology that does not fit the stated task, a version or product name that is wrong)
+- Flag metrics that look implausible or have no baseline ("improved performance 500%")
+- Flag skills that are listed under the wrong category
+- Treat these as questions to confirm, not accusations. Say "check this" and suggest wording. Do not spend more than a few lines on it, and skip it if everything reads fine.
+
+## Step 3: Output
+
+Use exactly this structure every time. Keep it short and scannable. Do not add other sections.
+
+```
+# Resume Review: <name or filename>
+Target: <role> | Pages: <n>
+
+## Scores (out of 10)
+| Area | Score | Reason |
+|---|---|---|
+| Layout and first impression | x/10 | <one line> |
+| Content and bullets | x/10 | <one line> |
+| Impact and metrics | x/10 | <one line> |
+| Skills and relevance | x/10 | <one line> |
+| Consistency and polish | x/10 | <one line> |
+| **Overall** | **x.x/10** | <band name> |
+
+## Strengths
+- <2 to 5 specific things that work, quoting the resume>
+
+## Growth Areas
+- <2 to 5 biggest gaps, most important first>
+
+## Recommendations
+### Fix now (typos and consistency)
+- "<exact original>" -> "<fix>" (location)
+
+### Decide
+- <choice the user must make, with a recommended option and why>
+
+### Add or cut
+- <what to add and what to trim, tied to their stage>
+
+### Technical check
+- <items to confirm, or "Nothing unclear.">
+
+### Rewrite examples
+- Before: "<bullet>"
+  After: "<stronger bullet>"
+```
+
+Rules:
+- The overall score is the plain average of the five area scores, rounded to one decimal. Band names are in `references/rubric.md`.
+- Use whole numbers for area scores. Use the rubric anchors, not gut feeling.
+- Every strength and issue cites something concrete from the resume.
+- Rewrite examples use only facts already on the resume. If a metric is missing, write a placeholder like `[X%]` and tell the user to fill in the real number. Never invent numbers, employers, or experience.
+- Give 2 or 3 rewrite examples. Omit a Recommendations subsection only if it has nothing in it, except Technical check, which always appears.
+- Be kind but direct. Do not inflate scores to be nice and do not invent flaws.
+
+## Add or cut by stage
+
+- Little or no experience: add 2 to 4 strong projects (stack, problem, measurable result), a GitHub link with READMEs, relevant coursework. Other options: hackathons, open source, research, TA or tutoring, club leadership. Put Projects right after Education.
+- Some internships: lead with Experience, keep the best 2 or 3 projects, drop weak or old ones, make bullets outcome focused.
+- Too much: cut high school, irrelevant jobs, duplicate skills, bullets with no outcome, keep one page.
+- Weak skills section: remove anything they could not discuss in an interview and add tools their bullets rely on.
+- Whitespace is better than filler. Only suggest adding content that is real and strong.
+
+## Privacy
+
+Resumes contain personal data. Review locally and do not post the resume text or contact details anywhere unless the user asks.
